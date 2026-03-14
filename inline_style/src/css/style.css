@@ -1,0 +1,20 @@
+.heading{
+    color: red;
+}
+.i{
+    width: 200px;
+}
+
+.c{
+    margin: 10px;
+    width: 200px;
+    border: 1px solid #ddd;
+    box-shadow: 1px 1px 3px 1px #ddd;
+}
+.t{
+    padding: 10px;
+}
+.ct{
+    display: flex;
+    flex-wrap: wrap;
+}
